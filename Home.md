@@ -9,7 +9,7 @@ What is the process like?
 1. Preparation
 
 Decide which Ethereum address you want your new tokens to go to & ensure you have multiple backups of that account.
-Decide the maximum amount of ETC you are willing to make from your scam (your Number of tokens). Ensure that account has 0.01 ETC or 0.01 ETH for gas, otherwise you will not be able to move your tokens.
+Decide the maximum amount of ETC you are willing to make from your offering(your Number of tokens). Ensure that account has 0.01 ETC or 0.01 ETH for gas, otherwise you will not be able to move your tokens.
 
 2. Launch a token
 
